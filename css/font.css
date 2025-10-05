@@ -1,0 +1,34 @@
+@font-face {
+    font-family: ArchivoBlack-Regular;
+    src: url(/fonts/ArchivoBlack-Regular.ttf);
+}
+
+@font-face {
+    font-family: AlwaysRadio;
+    src: url(/fonts/AlwaysRadio.ttf);
+}
+
+@font-face {
+    font-family: VAG-Rounded;
+    src: url(/fonts/18VAGRoundedMBold.ttf);
+}
+
+@font-face {
+    font-family: AlbertSansBlack;
+    src: url(/fonts/AlbertSans-Black.ttf);
+}
+
+@font-face {
+    font-family: AlbertSansBold;
+    src: url(/fonts/AlbertSans-Bold.ttf);
+}
+
+@font-face {
+    font-family: Baloo2Bold;
+    src: url(/fonts/Baloo2-Bold.ttf);
+}
+
+@font-face {
+    font-family: BalooRegular;
+    src: url(/fonts/Baloo-Regular.ttf);
+}

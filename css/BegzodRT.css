@@ -1,0 +1,520 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: ArchivoBlack-Regular;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+::selection {
+    background-color: black;
+    color: white;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+body {
+    background-color: black;
+    overflow-x: hidden;
+}
+
+.MainNoSide {
+    max-width: 1920px;
+    margin: 0 auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
+
+header img {
+    cursor: pointer;
+}
+
+.navbar {
+    display: flex;
+    gap: 70px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-family: ArchivoBlack-Regular;
+
+    &:hover {
+        color: #00aaff;
+        transition: 0.5s ease-in-out;
+    }
+}
+
+.btn {
+    position: relative;
+    display: inline-block;
+    width: 150px;
+    height: 50px;
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.5s ease, color 0.5s ease;
+}
+
+.btn:before {
+    content: "";
+    background: linear-gradient(
+        60deg,
+        black,
+        white
+    );
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    background-size: 400%;
+    z-index: -1;
+    filter: blur(5px);
+    -webkit-filter: blur(15px);
+    width: calc(100% + 2px);
+    height: calc(100% + 2px);
+    border-radius: 25px;
+    animation: btn 20s linear infinite;
+}
+
+@keyframes btn {
+    0% {
+        background-position: 0 0;
+    }
+    50% {
+        background-position: 400% 0;
+    }
+    100% {
+        background-position: 0 0;
+    }
+}
+
+.btn:after {
+    z-index: -1;
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    border-radius: 10px;
+}
+
+.btn:hover {
+    background-color: white;
+    opacity: 0.9;
+}
+
+.Editor_Colorist {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px;
+    color: white;
+    line-height: 60px;
+}
+
+.TextEditor {
+    flex-direction: column;
+}
+
+.editorColorist {
+    display: flex;
+    gap: 20px;
+
+    h2 {
+        font-family: AlwaysRadio;
+        font-size: 50px;
+    }
+}
+
+.Tsitata {
+    font-family: VAG-Rounded;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.PortfolioBtn {
+    position: relative;
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    width: 170px;
+    height: 50px;
+    border-radius: 25px;
+    box-shadow: 0 0 20px 0 white;
+    font-size: 20px;
+    font-family: AlbertSansBold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    overflow: hidden;
+    z-index: 0;
+    transition: all 0.4s ease;
+
+    img {
+        width: 20px;
+        transition: filter 0.4s ease;
+    }
+
+    &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: black;
+        z-index: -1;
+        transform: translateY(100%);
+        transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
+    }
+
+    &:hover {
+        color: white;
+    }
+
+    &:hover::before {
+        transform: translateY(0);
+    }
+}
+
+.Portfolio2nd {
+    font-size: 33px;
+    letter-spacing: 4px;
+}
+
+.MySomeWorks {
+    font-size: 40px;
+    letter-spacing: 3px;
+}
+
+.Portfolio2nd, .MySomeWorks {
+    font-family: Baloo2Bold;
+    color: white;
+    text-align: center;
+    margin: 40px 0px;
+}
+
+.PortfolioVideo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+
+    video {
+        width: 350px;
+        border-radius: 15px;
+        box-shadow: 0 0 20px 0 white;
+    }
+}
+
+.NextButtonImg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    gap: 30px;
+}
+
+.NextText {
+    h2 {
+        font-family: Baloo2Bold;
+    }
+}
+
+.ButtonImg {
+    img {
+        width: 60px;
+        cursor: pointer;
+    }
+}
+
+
+.AboutMeImgTextButton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+    margin: 100px 0;
+    color: white;
+
+    .AboutMeImg {
+        img {
+            width: 350px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px 0 white;
+        }
+    }
+}
+
+.AboutMeText {
+    h2 {
+        font-family: Baloo2Bold;
+        font-size: 35px;
+    }
+
+    h3 {
+        font-family: VAG-Rounded;
+        font-size: 35px;
+        line-height: 55px;
+        margin: 30px 0;
+        letter-spacing: 2px;
+    }
+}
+
+.AboutMePortfolioBtn {
+    position: relative;
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    width: 170px;
+    height: 50px;
+    border-radius: 25px;
+    box-shadow: 0 0 20px 0 white;
+    font-size: 20px;
+    font-family: AlbertSansBold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    overflow: hidden;
+    z-index: 0;
+    transition: all 0.4s ease;
+
+    img {
+        width: 20px;
+        transition: filter 0.4s ease;
+    }
+
+    &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: black;
+        z-index: -1;
+        transform: translateY(100%);
+        transition: transform 0.4s cubic-bezier(0.3, 1, 0.8, 1);
+    }
+
+    &:hover {
+        color: white;
+    }
+
+    &:hover::before {
+        transform: translateY(0);
+    }
+}
+
+.WhatgiveSimpfy {
+    display: grid;
+    text-align: center;
+    gap: 40px;
+    color: white;
+    font-family: BalooRegular;
+}
+
+.WhatIGive {
+    font-size: 35px;
+    letter-spacing: 3px;
+}
+
+.SimplifyPost {
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+.EditColorDeadlineImg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px 0px;
+    gap: 220px;
+}
+
+.Editcolordead {
+    h3 {
+        color: white;
+        font-family: VAG-Rounded;
+        font-size: 25px;
+        line-height: 80px;
+        margin: 10px 0;
+        cursor: pointer;
+        transition: 0.5s ease-in-out;
+
+        &:hover {
+            color: #00aaff;
+        }
+    }
+}
+
+.ECDImg {
+    width: 50%;
+    aspect-ratio: 1/1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+
+    img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+        display: block;
+    }
+}
+
+.HaveMessage {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.HaveContact {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+.HaveSend {
+    h2 {
+        font-size: 2.8rem;
+        margin-bottom: 5px;
+        color: #ffffff;
+        font-family: AlbertSansBlack;
+        line-height: 80px;
+    }
+    
+    h3 {
+        font-size: 1.5rem;
+        color: white;
+        margin-top: 0;
+        margin-bottom: 40px;
+        font-family: AlbertSansBlack;
+    }
+}
+
+.Contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+    .emailImg, .phoneNum, .telegram, .Kwork {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .emailImg img, .phoneNum img, .telegram img {
+        width: 24px;
+        height: 24px;
+    }
+
+    .Kwork img {
+        width: 35px;
+        height: 35px;
+        margin: -10px -8px;
+    }
+
+    a {
+        color: #e0e0e0;
+        text-decoration: none;
+        font-size: 1.1rem;
+        transition: color 0.3s ease;
+        font-family: Baloo2Bold;
+
+        &:hover {
+            color: #00aaff;
+        }
+    }
+}
+
+.NameMessage {
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+    
+    input, textarea {
+        width: 100%;
+        padding: 20px 0px;
+        background: none;
+        border: none;
+        border-bottom: 0.2px solid rgb(255, 255, 255);
+        color: #ffffff;
+        font-size: 1rem;
+    }
+
+    input::placeholder, textarea::placeholder {
+        color: rgb(195, 195, 195);
+    }
+}
+
+.nameemailinput {
+    display: flex;
+    gap: 20px;
+    
+    input {
+        width: 100%;
+        font-family: AlbertSansBlack;
+    }            
+}
+
+.SendMessageBtn {
+    height: 55px;
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.SendMessageBtn:hover {
+    background-color: black;
+    color: white;
+    transition: 0.5s ease;
+    box-shadow: white 0 0 20px;
+}
+.footer {
+    padding: 250px 20px 30px 20px;
+    color: #fff;
+    text-align: center;
+    line-height: 40px;
+}
+
+.footer-logo {
+    margin-bottom: 25px;
+}
+
+.footer-nav {
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer-nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+}
